@@ -1,0 +1,203 @@
+server-name: "Xaero SMP"
+server-ip: "xaerosmp.mcsh.gg"
+
+starting-balance: 1000
+
+scoreboard:
+  enabled: true
+  title: "&6&lXAERO SMP"
+
+orders:
+  max-per-player: 5
+  max-amount: 2304
+  min-price-each: 0.1
+
+auction:
+  duration-hours: 48
+  max-listings-per-player: 10
+  tax-percent: 5
+  min-price: 1
+
+# Format item: {material: NAMA_MATERIAL, buy: harga_beli, sell: harga_jual}
+# buy: 0 = tidak dijual di shop, sell: 0 = tidak bisa dijual
+shop:
+  categories:
+    blocks:
+      title: "&aBlocks"
+      icon: GRASS_BLOCK
+      items:
+        - {material: COBBLESTONE, buy: 6, sell: 1}
+        - {material: STONE, buy: 8, sell: 1}
+        - {material: DIRT, buy: 4, sell: 0.5}
+        - {material: SAND, buy: 8, sell: 1}
+        - {material: GRAVEL, buy: 8, sell: 1}
+        - {material: OAK_LOG, buy: 24, sell: 4}
+        - {material: SPRUCE_LOG, buy: 24, sell: 4}
+        - {material: OAK_PLANKS, buy: 8, sell: 1}
+        - {material: GLASS, buy: 12, sell: 2}
+        - {material: STONE_BRICKS, buy: 12, sell: 2}
+        - {material: BRICKS, buy: 30, sell: 5}
+        - {material: DEEPSLATE, buy: 10, sell: 1}
+        - {material: OBSIDIAN, buy: 250, sell: 40}
+    ores:
+      title: "&bOres"
+      icon: DIAMOND_PICKAXE
+      items:
+        - {material: COAL, buy: 20, sell: 5}
+        - {material: COPPER_INGOT, buy: 25, sell: 5}
+        - {material: IRON_INGOT, buy: 60, sell: 15}
+        - {material: GOLD_INGOT, buy: 100, sell: 25}
+        - {material: REDSTONE, buy: 30, sell: 6}
+        - {material: LAPIS_LAZULI, buy: 40, sell: 8}
+        - {material: QUARTZ, buy: 40, sell: 8}
+        - {material: DIAMOND, buy: 600, sell: 150}
+        - {material: EMERALD, buy: 500, sell: 100}
+        - {material: NETHERITE_INGOT, buy: 12000, sell: 3000}
+    farming:
+      title: "&eFarming"
+      icon: WHEAT
+      items:
+        - {material: WHEAT, buy: 12, sell: 2}
+        - {material: CARROT, buy: 12, sell: 2}
+        - {material: POTATO, buy: 12, sell: 2}
+        - {material: BEETROOT, buy: 12, sell: 2}
+        - {material: SUGAR_CANE, buy: 16, sell: 3}
+        - {material: PUMPKIN, buy: 20, sell: 4}
+        - {material: MELON_SLICE, buy: 8, sell: 1}
+        - {material: BAMBOO, buy: 10, sell: 1}
+        - {material: NETHER_WART, buy: 40, sell: 8}
+        - {material: COCOA_BEANS, buy: 20, sell: 4}
+    food:
+      title: "&6Food"
+      icon: COOKED_BEEF
+      items:
+        - {material: APPLE, buy: 15, sell: 2}
+        - {material: BREAD, buy: 20, sell: 3}
+        - {material: COOKED_BEEF, buy: 40, sell: 8}
+        - {material: COOKED_PORKCHOP, buy: 40, sell: 8}
+        - {material: COOKED_CHICKEN, buy: 30, sell: 6}
+        - {material: GOLDEN_CARROT, buy: 120, sell: 25}
+        - {material: GOLDEN_APPLE, buy: 800, sell: 0}
+    mobdrops:
+      title: "&cMob Drops"
+      icon: ENDER_PEARL
+      items:
+        - {material: BONE, buy: 20, sell: 4}
+        - {material: STRING, buy: 20, sell: 4}
+        - {material: GUNPOWDER, buy: 40, sell: 8}
+        - {material: ROTTEN_FLESH, buy: 5, sell: 1}
+        - {material: SPIDER_EYE, buy: 20, sell: 4}
+        - {material: SLIME_BALL, buy: 60, sell: 12}
+        - {material: ENDER_PEARL, buy: 150, sell: 30}
+        - {material: BLAZE_ROD, buy: 120, sell: 25}
+
+messages:
+  join: "&8[&a+&8] &7{player}"
+  quit: "&8[&c-&8] &7{player}"
+
+welcome:
+  - " "
+  - "&6&lXAERO SMP"
+  - "&7Selamat datang, &f{player}&7!"
+  - "&7IP: &e{ip}"
+  - "&7Ketik &f/daily&7, &f/kit starter&7, &f/shop"
+  - " "
+
+homes:
+  max: 3
+
+teleport:
+  warmup-seconds: 3
+
+rtp:
+  radius: 5000
+  min-radius: 300
+  cooldown-seconds: 300
+
+daily:
+  base: 500
+  streak-bonus: 250
+  max-streak: 7
+
+pvp:
+  kill-reward: 100
+  steal-percent: 5
+
+combat:
+  seconds: 20
+  blocked-commands: [home, homes, spawn, warp, tpa, tpahere, tpaccept, back, rtp, tp, shop, ah, sell, orders]
+
+chat:
+  cooldown-ms: 1500
+
+kits:
+  starter:
+    cooldown-hours: 24
+    items:
+      - {material: STONE_SWORD, amount: 1}
+      - {material: STONE_PICKAXE, amount: 1}
+      - {material: COOKED_BEEF, amount: 16}
+      - {material: OAK_LOG, amount: 16}
+  daily:
+    cooldown-hours: 24
+    items:
+      - {material: BREAD, amount: 8}
+      - {material: TORCH, amount: 32}
+      - {material: IRON_INGOT, amount: 4}
+
+# ===== Anti cheat (berbasis heuristik, atur sesuai server) =====
+anticheat:
+  enabled: true
+  min-tps: 17          # di bawah ini semua check dimatikan (hindari false flag saat lag)
+  max-ping: 500        # ping di atas ini tidak dicek
+  decay-seconds: 20    # VL berkurang 1 tiap sekian detik
+  punish-command: ""   # kosong = kick. Contoh: "tempban {player} 1d Cheat ({check})"
+  # Deteksi hacked client (Meteor dll) lewat probe translation key di sign tersembunyi.
+  client-detect:
+    enabled: true
+    delay-ticks: 60          # jeda setelah join sebelum dicek
+    action: KICK             # ALERT | KICK | COMMAND
+    command: ""              # untuk COMMAND, contoh: "ban {player} Hacked client ({client})"
+    keys:                    # nama: translation key milik mod tsb (maks bebas, dicek per 3 key)
+      meteor: key.meteor-client.open-gui
+      wurst: key.wurst.zoom
+      liquidbounce: liquidbounce.generic.enabled
+  # Mitigasi ESP pemain: sembunyikan pemain yang terhalang blok. Berat di server ramai, default mati.
+  anti-esp:
+    enabled: false
+    interval-ticks: 5
+    always-visible-range: 10
+    max-range: 64
+  checks:
+    speed:       {enabled: true, max-vl: 8, max-bps: 8.5}
+    fly:         {enabled: true, max-vl: 6, max-hover: 12}
+    timer:       {enabled: true, max-vl: 4, max-per-second: 28}
+    reach:       {enabled: true, max-vl: 8, max-reach: 3.8}
+    killaura:    {enabled: true, max-vl: 8, max-angle: 90, max-targets: 3}
+    autoclicker: {enabled: true, max-vl: 5, max-cps: 25}
+    nuker:       {enabled: true, max-vl: 5, max-per-second: 8}
+
+# ===== Crates (kunci dibagi lewat /keyall atau /crate give) =====
+# reward type: money | item | amethyst (tool: SWORD|PICKAXE|AXE|SHOVEL|HOE)
+crates:
+  amethyst:
+    name: "&d&lAmethyst Crate"
+    key-name: "&d&lAmethyst Key"
+    rewards:
+      - {type: money, amount: 1000, weight: 35}
+      - {type: money, amount: 5000, weight: 15}
+      - {type: item, material: DIAMOND, amount: 8, weight: 20}
+      - {type: item, material: GOLDEN_APPLE, amount: 4, weight: 15}
+      - {type: item, material: NETHERITE_INGOT, amount: 1, weight: 4, broadcast: true}
+      - {type: amethyst, tool: PICKAXE, weight: 3, broadcast: true}
+      - {type: amethyst, tool: SWORD, weight: 3, broadcast: true}
+      - {type: amethyst, tool: AXE, weight: 2, broadcast: true}
+  common:
+    name: "&a&lCommon Crate"
+    key-name: "&a&lCommon Key"
+    rewards:
+      - {type: money, amount: 250, weight: 40}
+      - {type: item, material: IRON_INGOT, amount: 16, weight: 25}
+      - {type: item, material: COOKED_BEEF, amount: 32, weight: 20}
+      - {type: item, material: DIAMOND, amount: 2, weight: 10}
+      - {type: item, material: EXPERIENCE_BOTTLE, amount: 16, weight: 5}

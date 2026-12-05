@@ -1,0 +1,30 @@
+name: XaeroSMP
+version: '${version}'
+main: dev.irwan.donuteco.DonutEco
+bootstrapper: dev.irwan.donuteco.XaeroBootstrap
+api-version: '26.2'
+author: Irwan
+description: Plugin Xaero SMP (ekonomi, shop, auction, orders, home/tpa/warp/rtp, anti cheat)
+
+permissions:
+  donuteco.admin:
+    description: Akses command admin (/eco, /ac, /setspawn, /setwarp, /heal, dll)
+    default: op
+  donuteco.alerts:
+    description: Menerima alert anti cheat
+    default: op
+  donuteco.bypass.ac:
+    description: Kebal dari anti cheat
+    default: false
+  donuteco.bypass.warmup:
+    description: Teleport tanpa warmup
+    default: false
+  donuteco.bypass.cooldown:
+    description: Tanpa cooldown (rtp, kit)
+    default: false
+  donuteco.bypass.chat:
+    description: Kebal anti spam chat
+    default: false
+  donuteco.homes.unlimited:
+    description: Home tanpa batas
+    default: false
